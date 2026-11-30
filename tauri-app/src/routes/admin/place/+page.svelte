@@ -8,7 +8,7 @@
 		WebcamManager,
 		type PlaceFormValues
 	} from '@place-view/ui';
-	import { ExternalLink, Trash2 } from 'lucide-svelte';
+	import { ExternalLink, Trash2 } from '@lucide/svelte';
 	import { getAdminContext } from '#lib/admin/admin-context.svelte';
 	import AdminShell from '#lib/components/admin/AdminShell.svelte';
 

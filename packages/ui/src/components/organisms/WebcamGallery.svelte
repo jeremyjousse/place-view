@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onDestroy, onMount } from 'svelte';
-	import { X, Maximize2, Minimize2, Share2, Check } from 'lucide-svelte';
+	import { X, Maximize2, Minimize2, Share2, Check } from '@lucide/svelte';
 	import type { Webcam } from '@place-view/core';
 
 	interface Props {

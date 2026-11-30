@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { Search, Heart, RotateCw } from 'lucide-svelte';
+	import { Search, Heart, RotateCw } from '@lucide/svelte';
 	import { placeService } from '@place-view/core';
 	import PlaceLogo from '../atoms/PlaceLogo.svelte';
 
@@ -88,8 +88,9 @@
 			</div>
 			<span
 				class="hidden text-[10px] font-black tracking-widest whitespace-nowrap uppercase sm:inline"
-				>Favorites Only</span
 			>
+				Favorites Only
+			</span>
 		</button>
 	</div>
 </header>

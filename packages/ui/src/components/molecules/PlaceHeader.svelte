@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { MapPin, ExternalLink } from 'lucide-svelte';
+	import { MapPin, ExternalLink } from '@lucide/svelte';
 	import Badge from '../atoms/Badge.svelte';
 	import type { Place } from '@place-view/core';
 
@@ -37,15 +37,15 @@
 	<div class="text-text-muted flex items-center gap-4">
 		<div class="flex items-center gap-1">
 			<MapPin size={16} />
-			<span class="text-[10px] font-bold tracking-widest uppercase"
-				>{place.state}, {place.country}</span
-			>
+			<span class="text-[10px] font-bold tracking-widest uppercase">
+				{place.state}, {place.country}
+			</span>
 		</div>
 		{#if place.coordinates?.latitude && place.coordinates?.longitude}
 			<div class="bg-border h-1 w-1 rounded-full"></div>
-			<span class="font-mono text-[10px] opacity-50"
-				>{place.coordinates.latitude.toFixed(4)}°N, {place.coordinates.longitude.toFixed(4)}°E</span
-			>
+			<span class="font-mono text-[10px] opacity-50">
+				{place.coordinates.latitude.toFixed(4)}°N, {place.coordinates.longitude.toFixed(4)}°E
+			</span>
 		{/if}
 	</div>
 </section>

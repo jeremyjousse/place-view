@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { LayoutList, Map as MapIcon, Wrench } from 'lucide-svelte';
+	import { LayoutList, Map as MapIcon, Wrench } from '@lucide/svelte';
 	import Button from '../atoms/Button.svelte';
 	import PlaceLogo from '../atoms/PlaceLogo.svelte';
 	import { resolveNavItems, type NavKey } from './nav';

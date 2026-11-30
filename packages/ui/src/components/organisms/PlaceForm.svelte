@@ -6,7 +6,7 @@
 		type Place,
 		type ValidationErrors
 	} from '@place-view/core';
-	import { Loader2, Save } from 'lucide-svelte';
+	import { Loader2, Save } from '@lucide/svelte';
 	import { untrack } from 'svelte';
 	import Badge from '../atoms/Badge.svelte';
 	import Button from '../atoms/Button.svelte';

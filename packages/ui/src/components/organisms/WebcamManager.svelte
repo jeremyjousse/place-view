@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { Webcam } from '@place-view/core';
-	import { Camera } from 'lucide-svelte';
+	import { Camera } from '@lucide/svelte';
 	import Badge from '../atoms/Badge.svelte';
 	import WebcamAddForm from '../molecules/WebcamAddForm.svelte';
 	import WebcamRow from '../molecules/WebcamRow.svelte';

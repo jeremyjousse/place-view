@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { Heart } from 'lucide-svelte';
+	import { Heart } from '@lucide/svelte';
 	import Badge from '../atoms/Badge.svelte';
 	import type { Place } from '@place-view/core';
 

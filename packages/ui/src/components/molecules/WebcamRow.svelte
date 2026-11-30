@@ -9,7 +9,7 @@
 		Pencil,
 		Trash2,
 		X
-	} from 'lucide-svelte';
+	} from '@lucide/svelte';
 	import Button from '../atoms/Button.svelte';
 	import FormField from '../atoms/FormField.svelte';
 	import IconButton from '../atoms/IconButton.svelte';
