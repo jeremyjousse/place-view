@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onDestroy, onMount } from 'svelte';
-	import { X, Maximize2, Minimize2, Share2, Check } from 'lucide-svelte';
+	import { X, Maximize2, Minimize2, Share2, Check } from '@lucide/svelte';
 	import type { Webcam } from '@place-view/core';
 
 	interface Props {
@@ -195,7 +195,7 @@
 
 			<div
 				bind:this={scrollContainer}
-				class="scrollbar-none h-full w-full overflow-x-auto overflow-y-hidden"
+				class="h-full w-full scrollbar-none overflow-x-auto overflow-y-hidden"
 			>
 				<button
 					type="button"
@@ -261,7 +261,7 @@
 
 	<!-- Thumbnails strip -->
 	{#if webcams.length > 1}
-		<div class="scrollbar-none flex gap-3 overflow-x-auto pb-2">
+		<div class="flex scrollbar-none gap-3 overflow-x-auto pb-2">
 			{#each webcams as webcam, index}
 				<button
 					class="border-border hover:border-primary/50 relative aspect-video w-32 shrink-0 cursor-pointer overflow-hidden rounded-xl border transition-all {selectedWebcamIndex ===
@@ -349,7 +349,7 @@
 			<div
 				bind:this={modalScrollContainer}
 				class="flex flex-1 items-center justify-center overflow-auto {isPanoramaScroll
-					? 'scrollbar-none cursor-grab active:cursor-grabbing'
+					? 'cursor-grab scrollbar-none active:cursor-grabbing'
 					: ''}"
 			>
 				<img

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { Heart, Share2, ArrowLeft, Check } from 'lucide-svelte';
+	import { Heart, Share2, ArrowLeft, Check } from '@lucide/svelte';
 	import {
 		favoritesStore,
 		type Place,

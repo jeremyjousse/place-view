@@ -7,9 +7,9 @@
 		"check": "tsc --noEmit",
 		"test": "vitest run",
 		"build": "true",
-		"lint": "prettier --check .",
-		"format": "prettier --write .",
-		"format:check": "prettier --check .",
+		"lint": "oxlint",
+		"format": "oxfmt",
+		"format:check": "oxfmt --check",
 		"import:roundshot": "jiti import-roundshot.ts",
 		"bump:tauri-version": "jiti bump-tauri-version.ts"
 	},
@@ -17,10 +17,12 @@
 		"@place-view/core": "workspace:*"
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.11",
+		"@typescript/native": "npm:typescript@^7.0.2",
 		"jiti": "^2.7.0",
-		"prettier": "^3.9.10",
-		"typescript": "^6.0.3",
-		"vitest": "^5.1.0"
+		"oxfmt": "0.80.0",
+		"oxlint": "^1.95.0",
+		"typescript": "npm:@typescript/typescript6@^6.0.2",
+		"vitest": "^5.1.2"
 	}
 }

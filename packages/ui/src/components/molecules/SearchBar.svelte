@@ -30,8 +30,10 @@
 				stroke="currentColor"
 				stroke-width="2.5"
 				stroke-linecap="square"
-				stroke-linejoin="miter"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg
+				stroke-linejoin="miter"
 			>
+				<circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" />
+			</svg>
 			<Input
 				bind:value
 				variant="bare"

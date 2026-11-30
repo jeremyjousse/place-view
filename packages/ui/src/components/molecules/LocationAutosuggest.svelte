@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { LocationPrediction } from '@place-view/core';
-	import { Loader2, MapPin } from 'lucide-svelte';
+	import { Loader2, MapPin } from '@lucide/svelte';
 	import FormField from '../atoms/FormField.svelte';
 	import Input from '../atoms/Input.svelte';
 

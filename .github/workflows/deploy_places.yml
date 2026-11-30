@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - ".github/workflows/deploy_places.yml"
+      - "pnpm-lock.yaml"
       - "resources/places.json"
       - "webapp/**"
   workflow_dispatch:
@@ -31,7 +32,7 @@ jobs:
         with:
           node-version: 26
           cache: pnpm
-          cache-dependency-path: webapp/pnpm-lock.yaml
+          cache-dependency-path: pnpm-lock.yaml
       - uses: actions/configure-pages@v6
       - name: Install dependencies
         run: pnpm --dir webapp install --frozen-lockfile

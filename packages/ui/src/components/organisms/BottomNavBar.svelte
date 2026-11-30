@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { LayoutList, Map as MapIcon, Wrench } from 'lucide-svelte';
+	import { LayoutList, Map as MapIcon, Wrench } from '@lucide/svelte';
 	import { resolveNavItems, type NavKey } from './nav';
 
 	interface Props {

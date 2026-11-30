@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import { FileJson2, FolderOpen } from 'lucide-svelte';
+	import { FileJson2, FolderOpen } from '@lucide/svelte';
 	import { AdminHeader, Button, EmptyState } from '@place-view/ui';
 	import { getAdminContext } from '#lib/admin/admin-context.svelte';
 

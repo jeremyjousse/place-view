@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { Place } from '@place-view/core';
-	import { AlertTriangle, Camera, ChevronRight } from 'lucide-svelte';
+	import { AlertTriangle, Camera, ChevronRight } from '@lucide/svelte';
 	import Badge from '../atoms/Badge.svelte';
 
 	interface Props {

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { validateWebcam, type ValidationErrors, type Webcam } from '@place-view/core';
-	import { Loader2, Plus, Sparkles } from 'lucide-svelte';
+	import { Loader2, Plus, Sparkles } from '@lucide/svelte';
 	import Button from '../atoms/Button.svelte';
 	import FormField from '../atoms/FormField.svelte';
 	import Input from '../atoms/Input.svelte';

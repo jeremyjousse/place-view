@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { CheckCircle2, AlertCircle, Info, X } from 'lucide-svelte';
+	import { CheckCircle2, AlertCircle, Info, X } from '@lucide/svelte';
 
 	export type ToastType = 'success' | 'error' | 'info';
 

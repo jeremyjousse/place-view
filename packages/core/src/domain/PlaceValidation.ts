@@ -6,7 +6,8 @@ export interface ValidationErrors {
 }
 
 export type ValidationResult<T> =
-	{ success: true; data: T } | { success: false; errors: ValidationErrors; message: string };
+	| { success: true; data: T }
+	| { success: false; errors: ValidationErrors; message: string };
 
 export function isValidHttpUrl(value: string): boolean {
 	const trimmed = value.trim();

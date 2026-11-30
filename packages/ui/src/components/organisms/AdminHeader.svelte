@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { ArrowLeft, FolderOpen, Plus, RotateCw } from 'lucide-svelte';
+	import { ArrowLeft, FolderOpen, Plus, RotateCw } from '@lucide/svelte';
 	import Button from '../atoms/Button.svelte';
 
 	interface Props {

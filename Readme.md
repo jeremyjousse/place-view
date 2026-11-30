@@ -1,5 +1,10 @@
 # Place view
 
+## Build requirements
+
+The Tauri app requires Rust 1.92 or newer.
+Linux dialogs use XDG Desktop Portal and require a compatible portal service.
+
 ## iOS display
 
 The iOS app hides the system status bar while a webcam is fullscreen.
